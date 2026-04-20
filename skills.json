@@ -1,0 +1,49 @@
+{
+  "registry_version": 1,
+  "skills": [
+    {
+      "id": "clawvoice",
+      "name": "ClawVoice",
+      "description": "Voice command integration — speak to LocalClaw with wake-word detection, streaming ASR, and per-turn PIN gating for destructive actions.",
+      "author": "snoips",
+      "version": "0.2.0",
+      "repo": "https://github.com/snoips/ClawVoice",
+      "install_from": "https://github.com/snoips/ClawVoice/archive/main.tar.gz",
+      "skill_subdir": "ClawVoice-main",
+      "tags": ["voice", "audio", "wake-word"]
+    },
+    {
+      "id": "hello-localclaw",
+      "name": "hello-localclaw",
+      "description": "Smoke-test skill. Prints a greeting to verify the skills pipeline is wired end-to-end.",
+      "author": "snoips",
+      "version": "0.1.0",
+      "repo": "https://github.com/snoips/localclaw",
+      "install_from": "https://github.com/snoips/localclaw/archive/main.tar.gz",
+      "skill_subdir": "localclaw-main/skills/hello-localclaw",
+      "tags": ["demo", "smoke-test"]
+    },
+    {
+      "id": "memory-search",
+      "name": "memory-search",
+      "description": "Hybrid FTS + vector search over your memory + vault. Requires the semantic memory stack (Ollama + sqlite-vec).",
+      "author": "snoips",
+      "version": "0.1.0",
+      "repo": "https://github.com/snoips/localclaw",
+      "install_from": "https://github.com/snoips/localclaw/archive/main.tar.gz",
+      "skill_subdir": "localclaw-main/skills/memory-search",
+      "tags": ["memory", "search", "vector"]
+    },
+    {
+      "id": "work-session-start",
+      "name": "work-session-start",
+      "description": "Start a ticket-anchored work session — resolves repo, creates branch, locks ticket, creates Obsidian + Notion stubs.",
+      "author": "snoips",
+      "version": "0.2.0",
+      "repo": "https://github.com/snoips/localclaw",
+      "install_from": "https://github.com/snoips/localclaw/archive/main.tar.gz",
+      "skill_subdir": "localclaw-main/skills/work-session-start",
+      "tags": ["workflow", "jira", "notion"]
+    }
+  ]
+}
