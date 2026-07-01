@@ -35,6 +35,17 @@
       "tags": ["memory", "search", "vector"]
     },
     {
+      "id": "tweetclaw",
+      "name": "TweetClaw",
+      "description": "OpenClaw skill guide for approved X/Twitter search, posting, media, monitor, draw, and export workflows through the TweetClaw plugin.",
+      "author": "Xquik-dev",
+      "version": "1.6.32",
+      "repo": "https://github.com/Xquik-dev/tweetclaw",
+      "install_from": "https://github.com/Xquik-dev/tweetclaw/archive/refs/heads/master.tar.gz",
+      "skill_subdir": "tweetclaw-master/skills/tweetclaw",
+      "tags": ["twitter", "x", "social-media", "openclaw-plugin"]
+    },
+    {
       "id": "work-session-start",
       "name": "work-session-start",
       "description": "Start a ticket-anchored work session — resolves repo, creates branch, locks ticket, creates Obsidian + Notion stubs.",
